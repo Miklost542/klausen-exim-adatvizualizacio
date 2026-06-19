@@ -1,0 +1,56 @@
+[
+  {
+    "contract": "RO36",
+    "amountRon": 1000000.0,
+    "startDate": "2025-08-08",
+    "endDate": "2026-08-07",
+    "interestRate": 6.75,
+    "duration": "12 LUNI",
+    "status": "PE ROL"
+  },
+  {
+    "contract": "RO77",
+    "amountRon": 1000000.0,
+    "startDate": "2025-08-21",
+    "endDate": "2026-08-21",
+    "interestRate": 6.4,
+    "duration": "12 LUNI",
+    "status": "PE ROL"
+  },
+  {
+    "contract": "RO06",
+    "amountRon": 500000.0,
+    "startDate": "2026-01-14",
+    "endDate": "2027-01-13",
+    "interestRate": 5.75,
+    "duration": "12 LUNI",
+    "status": "PE ROL"
+  },
+  {
+    "contract": "RO52",
+    "amountRon": 500000.0,
+    "startDate": "2026-02-27",
+    "endDate": "2027-02-27",
+    "interestRate": 5.4,
+    "duration": "12 LUNI",
+    "status": "PE ROL"
+  },
+  {
+    "contract": "RO24",
+    "amountRon": 1300000.0,
+    "startDate": "2026-04-07",
+    "endDate": "2027-04-07",
+    "interestRate": null,
+    "duration": "",
+    "status": "PE ROL"
+  },
+  {
+    "contract": "RO89",
+    "amountRon": 500000.0,
+    "startDate": "2026-04-29",
+    "endDate": "2026-06-29",
+    "interestRate": 5.25,
+    "duration": "2 LUNI",
+    "status": "PE ROL"
+  }
+]

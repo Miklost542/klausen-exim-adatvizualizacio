@@ -1,0 +1,152 @@
+[
+  {
+    "supplier": "LUCIDA",
+    "component": "Rendelésmaradék",
+    "amountRon": 781779.25
+  },
+  {
+    "supplier": "LUCIDA",
+    "component": "TVA + vám",
+    "amountRon": 518492.43
+  },
+  {
+    "supplier": "UNIONFIELD",
+    "component": "Rendelésmaradék",
+    "amountRon": 231936.0
+  },
+  {
+    "supplier": "UNIONFIELD",
+    "component": "TVA + vám",
+    "amountRon": 106286.4
+  },
+  {
+    "supplier": "JURONG",
+    "component": "Rendelésmaradék",
+    "amountRon": 231868.32
+  },
+  {
+    "supplier": "JURONG",
+    "component": "TVA + vám",
+    "amountRon": 106264.71
+  },
+  {
+    "supplier": "UR LIGHTING",
+    "component": "Rendelésmaradék",
+    "amountRon": 164423.15
+  },
+  {
+    "supplier": "UR LIGHTING",
+    "component": "TVA + vám",
+    "amountRon": 75281.12
+  },
+  {
+    "supplier": "EYARN",
+    "component": "Rendelésmaradék",
+    "amountRon": 154412.12
+  },
+  {
+    "supplier": "EYARN",
+    "component": "TVA + vám",
+    "amountRon": 70692.89
+  },
+  {
+    "supplier": "TOPJET",
+    "component": "Rendelésmaradék",
+    "amountRon": 101043.92
+  },
+  {
+    "supplier": "TOPJET",
+    "component": "TVA + vám",
+    "amountRon": 55495.44
+  },
+  {
+    "supplier": "MALANS",
+    "component": "Rendelésmaradék",
+    "amountRon": 94478.36
+  },
+  {
+    "supplier": "MALANS",
+    "component": "TVA + vám",
+    "amountRon": 43261.61
+  },
+  {
+    "supplier": "DIERLANG",
+    "component": "Rendelésmaradék",
+    "amountRon": 76939.33
+  },
+  {
+    "supplier": "DIERLANG",
+    "component": "TVA + vám",
+    "amountRon": 35260.95
+  },
+  {
+    "supplier": "PRECISION STAR",
+    "component": "Rendelésmaradék",
+    "amountRon": 72542.33
+  },
+  {
+    "supplier": "PRECISION STAR",
+    "component": "TVA + vám",
+    "amountRon": 33125.58
+  },
+  {
+    "supplier": "PHELP",
+    "component": "Rendelésmaradék",
+    "amountRon": 66953.4
+  },
+  {
+    "supplier": "PHELP",
+    "component": "TVA + vám",
+    "amountRon": 30608.16
+  },
+  {
+    "supplier": "LONYEAR",
+    "component": "Rendelésmaradék",
+    "amountRon": 50746.15
+  },
+  {
+    "supplier": "LONYEAR",
+    "component": "TVA + vám",
+    "amountRon": 23235.25
+  },
+  {
+    "supplier": "XIANDA",
+    "component": "Rendelésmaradék",
+    "amountRon": 36512.8
+  },
+  {
+    "supplier": "XIANDA",
+    "component": "TVA + vám",
+    "amountRon": 16719.2
+  },
+  {
+    "supplier": "MICLION",
+    "component": "Rendelésmaradék",
+    "amountRon": 30192.45
+  },
+  {
+    "supplier": "MICLION",
+    "component": "TVA + vám",
+    "amountRon": 13888.38
+  },
+  {
+    "supplier": "HARMONY",
+    "component": "Rendelésmaradék",
+    "amountRon": 25491.67
+  },
+  {
+    "supplier": "HARMONY",
+    "component": "TVA + vám",
+    "amountRon": 15375.23
+  },
+  {
+    "supplier": "ASTRACRAFT",
+    "component": "Rendelésmaradék",
+    "amountRon": 27913.68
+  },
+  {
+    "supplier": "ASTRACRAFT",
+    "component": "TVA + vám",
+    "amountRon": 12781.67
+  }
+]

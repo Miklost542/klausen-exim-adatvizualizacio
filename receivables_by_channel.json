@@ -1,0 +1,44 @@
+[
+  {
+    "channel": "KA",
+    "gross": 7889609.18,
+    "returns": -236238.95,
+    "net": 7653370.23,
+    "share": 0.837998490533006
+  },
+  {
+    "channel": "Agenti",
+    "gross": 1367130.97,
+    "returns": -79006.26,
+    "net": 1288124.71,
+    "share": 0.1410419888629212
+  },
+  {
+    "channel": "Vanzari proiecte",
+    "gross": 76712.4,
+    "returns": -1684.16,
+    "net": 75028.24,
+    "share": 0.008215145743360712
+  },
+  {
+    "channel": "Export",
+    "gross": 111332.36,
+    "returns": -48065.22,
+    "net": 63267.13,
+    "share": 0.0069273743354697085
+  },
+  {
+    "channel": "Diverse",
+    "gross": 53204.13,
+    "returns": -120.9,
+    "net": 53083.23,
+    "share": 0.0058122977558628264
+  },
+  {
+    "channel": "Mall Online",
+    "gross": 1347.0,
+    "returns": -1304.05,
+    "net": 42.95,
+    "share": 4.7027693796008395e-06
+  }
+]

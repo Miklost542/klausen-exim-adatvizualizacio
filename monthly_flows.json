@@ -1,0 +1,467 @@
+[
+  {
+    "month": "2024-01-01",
+    "metric": "Bruttó követelés",
+    "value": 18198.96
+  },
+  {
+    "month": "2024-01-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-01-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-02-01",
+    "metric": "Bruttó követelés",
+    "value": 16298.3
+  },
+  {
+    "month": "2024-02-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-02-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-03-01",
+    "metric": "Bruttó követelés",
+    "value": 446.65
+  },
+  {
+    "month": "2024-03-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-03-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-04-01",
+    "metric": "Bruttó követelés",
+    "value": 2352.06
+  },
+  {
+    "month": "2024-04-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-04-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-05-01",
+    "metric": "Bruttó követelés",
+    "value": 1000.0
+  },
+  {
+    "month": "2024-05-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-05-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-06-01",
+    "metric": "Bruttó követelés",
+    "value": 5893.6
+  },
+  {
+    "month": "2024-06-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-06-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-09-01",
+    "metric": "Bruttó követelés",
+    "value": 1827.41
+  },
+  {
+    "month": "2024-09-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-09-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2024-10-01",
+    "metric": "Bruttó követelés",
+    "value": 2774.68
+  },
+  {
+    "month": "2024-10-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2024-10-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-01-01",
+    "metric": "Bruttó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-01-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-01-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -122042.23
+  },
+  {
+    "month": "2025-02-01",
+    "metric": "Bruttó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-02-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-02-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-03-01",
+    "metric": "Bruttó követelés",
+    "value": 37747.11
+  },
+  {
+    "month": "2025-03-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-03-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-04-01",
+    "metric": "Bruttó követelés",
+    "value": 12155.0
+  },
+  {
+    "month": "2025-04-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-04-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-05-01",
+    "metric": "Bruttó követelés",
+    "value": 22730.2
+  },
+  {
+    "month": "2025-05-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-05-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-06-01",
+    "metric": "Bruttó követelés",
+    "value": 7457.94
+  },
+  {
+    "month": "2025-06-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-06-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-07-01",
+    "metric": "Bruttó követelés",
+    "value": 3494.95
+  },
+  {
+    "month": "2025-07-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-07-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-08-01",
+    "metric": "Bruttó követelés",
+    "value": 6903.89
+  },
+  {
+    "month": "2025-08-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-08-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-09-01",
+    "metric": "Bruttó követelés",
+    "value": 7975.99
+  },
+  {
+    "month": "2025-09-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-09-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-10-01",
+    "metric": "Bruttó követelés",
+    "value": 10082.9
+  },
+  {
+    "month": "2025-10-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-10-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-11-01",
+    "metric": "Bruttó követelés",
+    "value": 7807.71
+  },
+  {
+    "month": "2025-11-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-11-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2025-12-01",
+    "metric": "Bruttó követelés",
+    "value": 77224.05
+  },
+  {
+    "month": "2025-12-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2025-12-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2026-01-01",
+    "metric": "Bruttó követelés",
+    "value": 37399.36
+  },
+  {
+    "month": "2026-01-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2026-01-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -3809.78
+  },
+  {
+    "month": "2026-03-01",
+    "metric": "Bruttó követelés",
+    "value": 85948.03
+  },
+  {
+    "month": "2026-03-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2026-03-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -6548.95
+  },
+  {
+    "month": "2026-04-01",
+    "metric": "Bruttó követelés",
+    "value": 1028764.05
+  },
+  {
+    "month": "2026-04-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2026-04-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -20126.32
+  },
+  {
+    "month": "2026-05-01",
+    "metric": "Bruttó követelés",
+    "value": 2905050.18
+  },
+  {
+    "month": "2026-05-01",
+    "metric": "Nettó követelés",
+    "value": 4113737.1
+  },
+  {
+    "month": "2026-05-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -72448.61
+  },
+  {
+    "month": "2026-06-01",
+    "metric": "Bruttó követelés",
+    "value": 2518910.62
+  },
+  {
+    "month": "2026-06-01",
+    "metric": "Nettó követelés",
+    "value": 2432323.11
+  },
+  {
+    "month": "2026-06-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -86587.51
+  },
+  {
+    "month": "2026-07-01",
+    "metric": "Bruttó követelés",
+    "value": 2276649.87
+  },
+  {
+    "month": "2026-07-01",
+    "metric": "Nettó követelés",
+    "value": 2245694.27
+  },
+  {
+    "month": "2026-07-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -30955.6
+  },
+  {
+    "month": "2026-08-01",
+    "metric": "Bruttó követelés",
+    "value": 288691.25
+  },
+  {
+    "month": "2026-08-01",
+    "metric": "Nettó követelés",
+    "value": 284660.75
+  },
+  {
+    "month": "2026-08-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -4030.5
+  },
+  {
+    "month": "2026-09-01",
+    "metric": "Bruttó követelés",
+    "value": 14838.74
+  },
+  {
+    "month": "2026-09-01",
+    "metric": "Nettó követelés",
+    "value": 14838.74
+  },
+  {
+    "month": "2026-09-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2026-11-01",
+    "metric": "Bruttó követelés",
+    "value": 37842.51
+  },
+  {
+    "month": "2026-11-01",
+    "metric": "Nettó követelés",
+    "value": 37842.51
+  },
+  {
+    "month": "2026-11-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2026-12-01",
+    "metric": "Bruttó követelés",
+    "value": 3820.01
+  },
+  {
+    "month": "2026-12-01",
+    "metric": "Nettó követelés",
+    "value": 3820.01
+  },
+  {
+    "month": "2026-12-01",
+    "metric": "Retúr / kompenzáció",
+    "value": 0.0
+  },
+  {
+    "month": "2027-01-01",
+    "metric": "Bruttó követelés",
+    "value": 59050.02
+  },
+  {
+    "month": "2027-01-01",
+    "metric": "Nettó követelés",
+    "value": 0.0
+  },
+  {
+    "month": "2027-01-01",
+    "metric": "Retúr / kompenzáció",
+    "value": -10692.15
+  }
+]

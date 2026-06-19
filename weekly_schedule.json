@@ -1,0 +1,507 @@
+[
+  {
+    "week": 1,
+    "month": "2026-01-01",
+    "amountRon": 10164.78
+  },
+  {
+    "week": 2,
+    "month": "2026-01-01",
+    "amountRon": 7260.03
+  },
+  {
+    "week": 3,
+    "month": "2024-01-01",
+    "amountRon": 17159.85
+  },
+  {
+    "week": 3,
+    "month": "2026-01-01",
+    "amountRon": 7388.59
+  },
+  {
+    "week": 4,
+    "month": "2024-01-01",
+    "amountRon": 1039.11
+  },
+  {
+    "week": 5,
+    "month": "2026-01-01",
+    "amountRon": 12585.96
+  },
+  {
+    "week": 6,
+    "month": "2024-02-01",
+    "amountRon": 1075.74
+  },
+  {
+    "week": 6,
+    "month": "2026-02-01",
+    "amountRon": 7050.08
+  },
+  {
+    "week": 7,
+    "month": "2024-02-01",
+    "amountRon": 5658.94
+  },
+  {
+    "week": 7,
+    "month": "2026-02-01",
+    "amountRon": 12848.57
+  },
+  {
+    "week": 8,
+    "month": "2024-02-01",
+    "amountRon": 850.97
+  },
+  {
+    "week": 8,
+    "month": "2026-02-01",
+    "amountRon": 27483.99
+  },
+  {
+    "week": 9,
+    "month": "2024-02-01",
+    "amountRon": 8712.65
+  },
+  {
+    "week": 9,
+    "month": "2026-02-01",
+    "amountRon": 11667.38
+  },
+  {
+    "week": 10,
+    "month": "2025-03-01",
+    "amountRon": 4282.37
+  },
+  {
+    "week": 10,
+    "month": "2026-03-01",
+    "amountRon": 24341.78
+  },
+  {
+    "week": 11,
+    "month": "2025-03-01",
+    "amountRon": 4023.33
+  },
+  {
+    "week": 11,
+    "month": "2026-03-01",
+    "amountRon": 11193.29
+  },
+  {
+    "week": 12,
+    "month": "2025-03-01",
+    "amountRon": 1911.95
+  },
+  {
+    "week": 12,
+    "month": "2026-03-01",
+    "amountRon": 5679.97
+  },
+  {
+    "week": 13,
+    "month": "2024-03-01",
+    "amountRon": 446.65
+  },
+  {
+    "week": 13,
+    "month": "2025-03-01",
+    "amountRon": 27529.46
+  },
+  {
+    "week": 13,
+    "month": "2026-03-01",
+    "amountRon": 9390.98
+  },
+  {
+    "week": 14,
+    "month": "2026-03-01",
+    "amountRon": 35342.02
+  },
+  {
+    "week": 14,
+    "month": "2026-04-01",
+    "amountRon": 43119.26
+  },
+  {
+    "week": 15,
+    "month": "2025-04-01",
+    "amountRon": 2186.27
+  },
+  {
+    "week": 15,
+    "month": "2026-04-01",
+    "amountRon": 46082.15
+  },
+  {
+    "week": 16,
+    "month": "2025-04-01",
+    "amountRon": 2804.66
+  },
+  {
+    "week": 16,
+    "month": "2026-04-01",
+    "amountRon": 28186.8
+  },
+  {
+    "week": 17,
+    "month": "2024-04-01",
+    "amountRon": 843.94
+  },
+  {
+    "week": 17,
+    "month": "2025-04-01",
+    "amountRon": 5527.03
+  },
+  {
+    "week": 17,
+    "month": "2026-04-01",
+    "amountRon": 12152.51
+  },
+  {
+    "week": 18,
+    "month": "2024-04-01",
+    "amountRon": 1508.12
+  },
+  {
+    "week": 18,
+    "month": "2025-04-01",
+    "amountRon": 1637.04
+  },
+  {
+    "week": 18,
+    "month": "2025-05-01",
+    "amountRon": 5553.09
+  },
+  {
+    "week": 18,
+    "month": "2026-04-01",
+    "amountRon": 899223.33
+  },
+  {
+    "week": 18,
+    "month": "2026-05-01",
+    "amountRon": 18472.9
+  },
+  {
+    "week": 19,
+    "month": "2025-05-01",
+    "amountRon": 7621.78
+  },
+  {
+    "week": 19,
+    "month": "2026-05-01",
+    "amountRon": 278227.64
+  },
+  {
+    "week": 20,
+    "month": "2025-05-01",
+    "amountRon": 2564.36
+  },
+  {
+    "week": 20,
+    "month": "2026-05-01",
+    "amountRon": 624555.8
+  },
+  {
+    "week": 21,
+    "month": "2024-05-01",
+    "amountRon": 1000.0
+  },
+  {
+    "week": 21,
+    "month": "2025-05-01",
+    "amountRon": 1981.64
+  },
+  {
+    "week": 21,
+    "month": "2026-05-01",
+    "amountRon": 765545.79
+  },
+  {
+    "week": 22,
+    "month": "2025-05-01",
+    "amountRon": 5009.33
+  },
+  {
+    "week": 22,
+    "month": "2026-05-01",
+    "amountRon": 1194321.98
+  },
+  {
+    "week": 23,
+    "month": "2024-06-01",
+    "amountRon": 5249.26
+  },
+  {
+    "week": 23,
+    "month": "2025-06-01",
+    "amountRon": 624.18
+  },
+  {
+    "week": 23,
+    "month": "2026-05-01",
+    "amountRon": 23926.07
+  },
+  {
+    "week": 23,
+    "month": "2026-06-01",
+    "amountRon": 85799.33
+  },
+  {
+    "week": 24,
+    "month": "2024-06-01",
+    "amountRon": 644.34
+  },
+  {
+    "week": 24,
+    "month": "2025-06-01",
+    "amountRon": 2575.67
+  },
+  {
+    "week": 24,
+    "month": "2026-06-01",
+    "amountRon": 536819.31
+  },
+  {
+    "week": 25,
+    "month": "2025-06-01",
+    "amountRon": 1242.57
+  },
+  {
+    "week": 25,
+    "month": "2026-06-01",
+    "amountRon": 645948.31
+  },
+  {
+    "week": 26,
+    "month": "2025-06-01",
+    "amountRon": 3015.52
+  },
+  {
+    "week": 26,
+    "month": "2026-06-01",
+    "amountRon": 532604.17
+  },
+  {
+    "week": 27,
+    "month": "2025-07-01",
+    "amountRon": 542.73
+  },
+  {
+    "week": 27,
+    "month": "2026-06-01",
+    "amountRon": 717739.5
+  },
+  {
+    "week": 27,
+    "month": "2026-07-01",
+    "amountRon": 89717.73
+  },
+  {
+    "week": 28,
+    "month": "2025-07-01",
+    "amountRon": 1219.33
+  },
+  {
+    "week": 28,
+    "month": "2026-07-01",
+    "amountRon": 553493.68
+  },
+  {
+    "week": 29,
+    "month": "2025-07-01",
+    "amountRon": 485.63
+  },
+  {
+    "week": 29,
+    "month": "2026-07-01",
+    "amountRon": 458167.25
+  },
+  {
+    "week": 30,
+    "month": "2026-07-01",
+    "amountRon": 347043.47
+  },
+  {
+    "week": 31,
+    "month": "2025-07-01",
+    "amountRon": 1247.26
+  },
+  {
+    "week": 31,
+    "month": "2026-07-01",
+    "amountRon": 828227.74
+  },
+  {
+    "week": 32,
+    "month": "2025-08-01",
+    "amountRon": 894.69
+  },
+  {
+    "week": 32,
+    "month": "2026-08-01",
+    "amountRon": 66013.97
+  },
+  {
+    "week": 33,
+    "month": "2025-08-01",
+    "amountRon": 646.05
+  },
+  {
+    "week": 33,
+    "month": "2026-08-01",
+    "amountRon": 121813.77
+  },
+  {
+    "week": 34,
+    "month": "2025-08-01",
+    "amountRon": 609.75
+  },
+  {
+    "week": 34,
+    "month": "2026-08-01",
+    "amountRon": 53196.29
+  },
+  {
+    "week": 35,
+    "month": "2025-08-01",
+    "amountRon": 4753.4
+  },
+  {
+    "week": 35,
+    "month": "2026-08-01",
+    "amountRon": 47667.22
+  },
+  {
+    "week": 36,
+    "month": "2025-09-01",
+    "amountRon": 2740.96
+  },
+  {
+    "week": 37,
+    "month": "2025-09-01",
+    "amountRon": 1027.01
+  },
+  {
+    "week": 37,
+    "month": "2026-09-01",
+    "amountRon": 12838.74
+  },
+  {
+    "week": 38,
+    "month": "2025-09-01",
+    "amountRon": 519.11
+  },
+  {
+    "week": 39,
+    "month": "2024-09-01",
+    "amountRon": 1827.41
+  },
+  {
+    "week": 39,
+    "month": "2025-09-01",
+    "amountRon": 3191.59
+  },
+  {
+    "week": 39,
+    "month": "2026-09-01",
+    "amountRon": 2000.0
+  },
+  {
+    "week": 40,
+    "month": "2024-10-01",
+    "amountRon": 457.2
+  },
+  {
+    "week": 40,
+    "month": "2025-09-01",
+    "amountRon": 497.32
+  },
+  {
+    "week": 41,
+    "month": "2024-10-01",
+    "amountRon": 1906.75
+  },
+  {
+    "week": 41,
+    "month": "2025-10-01",
+    "amountRon": 2054.01
+  },
+  {
+    "week": 42,
+    "month": "2024-10-01",
+    "amountRon": 3.0
+  },
+  {
+    "week": 42,
+    "month": "2025-10-01",
+    "amountRon": 1210.86
+  },
+  {
+    "week": 43,
+    "month": "2025-10-01",
+    "amountRon": 2036.39
+  },
+  {
+    "week": 44,
+    "month": "2024-10-01",
+    "amountRon": 407.73
+  },
+  {
+    "week": 44,
+    "month": "2025-10-01",
+    "amountRon": 4781.64
+  },
+  {
+    "week": 45,
+    "month": "2025-11-01",
+    "amountRon": 1647.67
+  },
+  {
+    "week": 46,
+    "month": "2025-11-01",
+    "amountRon": 2510.85
+  },
+  {
+    "week": 47,
+    "month": "2025-11-01",
+    "amountRon": 330.83
+  },
+  {
+    "week": 47,
+    "month": "2026-11-01",
+    "amountRon": 37842.51
+  },
+  {
+    "week": 48,
+    "month": "2025-11-01",
+    "amountRon": 3318.36
+  },
+  {
+    "week": 49,
+    "month": "2025-12-01",
+    "amountRon": 50179.21
+  },
+  {
+    "week": 50,
+    "month": "2025-12-01",
+    "amountRon": 3398.04
+  },
+  {
+    "week": 51,
+    "month": "2025-12-01",
+    "amountRon": 17878.32
+  },
+  {
+    "week": 52,
+    "month": "2025-12-01",
+    "amountRon": 5098.24
+  },
+  {
+    "week": 53,
+    "month": "2025-12-01",
+    "amountRon": 670.24
+  }
+]

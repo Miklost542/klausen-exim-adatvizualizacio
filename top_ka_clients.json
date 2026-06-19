@@ -1,0 +1,58 @@
+[
+  {
+    "partner": "DEDEMAN SRL",
+    "channel": "KA",
+    "gross": 5994500.74,
+    "returns": -14687.0,
+    "net": 5979813.74,
+    "shareOfKA": 0.781330780098259
+  },
+  {
+    "partner": "LEROY MERLIN ROMANIA SRL",
+    "channel": "KA",
+    "gross": 840941.24,
+    "returns": -11921.58,
+    "net": 829019.66,
+    "shareOfKA": 0.10832086179068737
+  },
+  {
+    "partner": "ALTEX ROMANIA SRL",
+    "channel": "KA",
+    "gross": 639196.09,
+    "returns": -137123.67,
+    "net": 502072.42,
+    "shareOfKA": 0.06560148068833008
+  },
+  {
+    "partner": "HORNBACH CENTRALA SRL",
+    "channel": "KA",
+    "gross": 308082.48,
+    "returns": 0.0,
+    "net": 308082.48,
+    "shareOfKA": 0.04025448532331815
+  },
+  {
+    "partner": "AMBIENT PRO CONCEPT S.R.L.",
+    "channel": "KA",
+    "gross": 29179.17,
+    "returns": -2429.77,
+    "net": 26749.4,
+    "shareOfKA": 0.003495113807534808
+  },
+  {
+    "partner": "ARABESQUE SRL",
+    "channel": "KA",
+    "gross": 10526.63,
+    "returns": -1928.04,
+    "net": 8598.59,
+    "shareOfKA": 0.0011235037284698247
+  },
+  {
+    "partner": "BRICOSTORE ROMANIA S.R.L.",
+    "channel": "KA",
+    "gross": 67182.84,
+    "returns": -68148.89,
+    "net": -966.05,
+    "shareOfKA": -0.00012622543659928864
+  }
+]

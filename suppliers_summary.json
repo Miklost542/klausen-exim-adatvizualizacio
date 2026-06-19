@@ -1,0 +1,162 @@
+[
+  {
+    "supplier": "LUCIDA",
+    "orders": 7,
+    "totalOrderUsd": 357088.45,
+    "unpaidOrdersRon": 781779.25,
+    "taxCustomsRon": 518492.43,
+    "totalPayRon": 1300271.68
+  },
+  {
+    "supplier": "UNIONFIELD",
+    "orders": 1,
+    "totalOrderUsd": 73200.0,
+    "unpaidOrdersRon": 231936.0,
+    "taxCustomsRon": 106286.4,
+    "totalPayRon": 338222.4
+  },
+  {
+    "supplier": "JURONG",
+    "orders": 1,
+    "totalOrderUsd": 73185.06,
+    "unpaidOrdersRon": 231868.32,
+    "taxCustomsRon": 106264.71,
+    "totalPayRon": 338133.03
+  },
+  {
+    "supplier": "UR LIGHTING",
+    "orders": 1,
+    "totalOrderUsd": 51846.5,
+    "unpaidOrdersRon": 164423.15,
+    "taxCustomsRon": 75281.12,
+    "totalPayRon": 239704.26
+  },
+  {
+    "supplier": "EYARN",
+    "orders": 2,
+    "totalOrderUsd": 48686.56,
+    "unpaidOrdersRon": 154412.12,
+    "taxCustomsRon": 70692.89,
+    "totalPayRon": 225105.0
+  },
+  {
+    "supplier": "TOPJET",
+    "orders": 2,
+    "totalOrderUsd": 38220.0,
+    "unpaidOrdersRon": 101043.92,
+    "taxCustomsRon": 55495.44,
+    "totalPayRon": 156539.36
+  },
+  {
+    "supplier": "MALANS",
+    "orders": 1,
+    "totalOrderUsd": 29794.5,
+    "unpaidOrdersRon": 94478.36,
+    "taxCustomsRon": 43261.61,
+    "totalPayRon": 137739.97
+  },
+  {
+    "supplier": "DIERLANG",
+    "orders": 2,
+    "totalOrderUsd": 24284.4,
+    "unpaidOrdersRon": 76939.33,
+    "taxCustomsRon": 35260.95,
+    "totalPayRon": 112200.28
+  },
+  {
+    "supplier": "PRECISION STAR",
+    "orders": 1,
+    "totalOrderUsd": 22813.76,
+    "unpaidOrdersRon": 72542.33,
+    "taxCustomsRon": 33125.58,
+    "totalPayRon": 105667.91
+  },
+  {
+    "supplier": "PHELP",
+    "orders": 1,
+    "totalOrderUsd": 21080.0,
+    "unpaidOrdersRon": 66953.4,
+    "taxCustomsRon": 30608.16,
+    "totalPayRon": 97561.56
+  },
+  {
+    "supplier": "LONYEAR",
+    "orders": 1,
+    "totalOrderUsd": 16002.24,
+    "unpaidOrdersRon": 50746.15,
+    "taxCustomsRon": 23235.25,
+    "totalPayRon": 73981.4
+  },
+  {
+    "supplier": "XIANDA",
+    "orders": 1,
+    "totalOrderUsd": 11514.6,
+    "unpaidOrdersRon": 36512.8,
+    "taxCustomsRon": 16719.2,
+    "totalPayRon": 53232.0
+  },
+  {
+    "supplier": "MICLION",
+    "orders": 1,
+    "totalOrderUsd": 9565.0,
+    "unpaidOrdersRon": 30192.45,
+    "taxCustomsRon": 13888.38,
+    "totalPayRon": 44080.83
+  },
+  {
+    "supplier": "HARMONY",
+    "orders": 2,
+    "totalOrderUsd": 10589.0,
+    "unpaidOrdersRon": 25491.67,
+    "taxCustomsRon": 15375.23,
+    "totalPayRon": 40866.9
+  },
+  {
+    "supplier": "ASTRACRAFT",
+    "orders": 1,
+    "totalOrderUsd": 8802.8,
+    "unpaidOrdersRon": 27913.68,
+    "taxCustomsRon": 12781.67,
+    "totalPayRon": 40695.34
+  },
+  {
+    "supplier": "WINWAY",
+    "orders": 1,
+    "totalOrderUsd": 6250.0,
+    "unpaidOrdersRon": 19705.5,
+    "taxCustomsRon": 9075.0,
+    "totalPayRon": 28780.5
+  },
+  {
+    "supplier": "AUTHOR",
+    "orders": 1,
+    "totalOrderUsd": 3997.2,
+    "unpaidOrdersRon": 12675.12,
+    "taxCustomsRon": 5803.93,
+    "totalPayRon": 18479.06
+  },
+  {
+    "supplier": "YOYO",
+    "orders": 2,
+    "totalOrderUsd": 8911.0,
+    "unpaidOrdersRon": 0.0,
+    "taxCustomsRon": 12938.77,
+    "totalPayRon": 12938.77
+  },
+  {
+    "supplier": "GETE",
+    "orders": 1,
+    "totalOrderUsd": 3600.0,
+    "unpaidOrdersRon": 0.0,
+    "taxCustomsRon": 5227.2,
+    "totalPayRon": 5227.2
+  },
+  {
+    "supplier": "CINDY",
+    "orders": 1,
+    "totalOrderUsd": 1689.58,
+    "unpaidOrdersRon": 0.0,
+    "taxCustomsRon": 2453.27,
+    "totalPayRon": 2453.27
+  }
+]

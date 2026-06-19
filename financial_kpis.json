@@ -1,0 +1,222 @@
+[
+  {
+    "year": 2015,
+    "metric": "ROA",
+    "value": 19.69
+  },
+  {
+    "year": 2015,
+    "metric": "ROE",
+    "value": 22.3
+  },
+  {
+    "year": 2015,
+    "metric": "Nettó profitráta",
+    "value": 20.07
+  },
+  {
+    "year": 2015,
+    "metric": "Eladósodottság",
+    "value": 11.83
+  },
+  {
+    "year": 2016,
+    "metric": "ROA",
+    "value": 20.46
+  },
+  {
+    "year": 2016,
+    "metric": "ROE",
+    "value": 61.73
+  },
+  {
+    "year": 2016,
+    "metric": "Nettó profitráta",
+    "value": 19.86
+  },
+  {
+    "year": 2016,
+    "metric": "Eladósodottság",
+    "value": 66.9
+  },
+  {
+    "year": 2017,
+    "metric": "ROA",
+    "value": 16.89
+  },
+  {
+    "year": 2017,
+    "metric": "ROE",
+    "value": 93.9
+  },
+  {
+    "year": 2017,
+    "metric": "Nettó profitráta",
+    "value": 16.78
+  },
+  {
+    "year": 2017,
+    "metric": "Eladósodottság",
+    "value": 82.08
+  },
+  {
+    "year": 2018,
+    "metric": "ROA",
+    "value": 18.72
+  },
+  {
+    "year": 2018,
+    "metric": "ROE",
+    "value": 57.5
+  },
+  {
+    "year": 2018,
+    "metric": "Nettó profitráta",
+    "value": 20.26
+  },
+  {
+    "year": 2018,
+    "metric": "Eladósodottság",
+    "value": 67.44
+  },
+  {
+    "year": 2019,
+    "metric": "ROA",
+    "value": 23.92
+  },
+  {
+    "year": 2019,
+    "metric": "ROE",
+    "value": 98.57
+  },
+  {
+    "year": 2019,
+    "metric": "Nettó profitráta",
+    "value": 22.05
+  },
+  {
+    "year": 2019,
+    "metric": "Eladósodottság",
+    "value": 75.94
+  },
+  {
+    "year": 2020,
+    "metric": "ROA",
+    "value": 15.02
+  },
+  {
+    "year": 2020,
+    "metric": "ROE",
+    "value": 40.77
+  },
+  {
+    "year": 2020,
+    "metric": "Nettó profitráta",
+    "value": 17.49
+  },
+  {
+    "year": 2020,
+    "metric": "Eladósodottság",
+    "value": 63.3
+  },
+  {
+    "year": 2021,
+    "metric": "ROA",
+    "value": 8.86
+  },
+  {
+    "year": 2021,
+    "metric": "ROE",
+    "value": 20.91
+  },
+  {
+    "year": 2021,
+    "metric": "Nettó profitráta",
+    "value": 10.05
+  },
+  {
+    "year": 2021,
+    "metric": "Eladósodottság",
+    "value": 57.7
+  },
+  {
+    "year": 2022,
+    "metric": "ROA",
+    "value": 5.65
+  },
+  {
+    "year": 2022,
+    "metric": "ROE",
+    "value": 95.38
+  },
+  {
+    "year": 2022,
+    "metric": "Nettó profitráta",
+    "value": 6.78
+  },
+  {
+    "year": 2022,
+    "metric": "Eladósodottság",
+    "value": 94.1
+  },
+  {
+    "year": 2023,
+    "metric": "ROA",
+    "value": 5.9
+  },
+  {
+    "year": 2023,
+    "metric": "ROE",
+    "value": 52.67
+  },
+  {
+    "year": 2023,
+    "metric": "Nettó profitráta",
+    "value": 8.78
+  },
+  {
+    "year": 2023,
+    "metric": "Eladósodottság",
+    "value": 88.96
+  },
+  {
+    "year": 2024,
+    "metric": "ROA",
+    "value": 9.4
+  },
+  {
+    "year": 2024,
+    "metric": "ROE",
+    "value": 97.47
+  },
+  {
+    "year": 2024,
+    "metric": "Nettó profitráta",
+    "value": 14.18
+  },
+  {
+    "year": 2024,
+    "metric": "Eladósodottság",
+    "value": 90.52
+  },
+  {
+    "year": 2025,
+    "metric": "ROA",
+    "value": 6.25
+  },
+  {
+    "year": 2025,
+    "metric": "ROE",
+    "value": 95.62
+  },
+  {
+    "year": 2025,
+    "metric": "Nettó profitráta",
+    "value": 7.69
+  },
+  {
+    "year": 2025,
+    "metric": "Eladósodottság",
+    "value": 93.49
+  }
+]

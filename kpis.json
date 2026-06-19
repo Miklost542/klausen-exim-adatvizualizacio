@@ -1,0 +1,23 @@
+{
+  "company": "KLAUSEN EXIM SRL",
+  "cui": "6839312",
+  "generatedAt": "2026-06-19",
+  "sourceWorkbook": "MINDEN(1).xlsx",
+  "receivableDocuments": 2689,
+  "returnDocuments": 209,
+  "uniqueClients": 213,
+  "grossReceivablesRon": 9499336.04,
+  "returnsRon": -366419.55,
+  "netReceivablesRon": 9132916.49,
+  "supplierPayablesRon": 3371880.72,
+  "latestCashDate": "2026-06-02",
+  "latestCashRon": 1983398.88,
+  "depositsRon": 4800000.0,
+  "workingLiquidityRon": 7744434.65,
+  "extendedLiquidityRon": 12544434.65,
+  "publicRevenue2025Ron": 33635992,
+  "publicNetProfit2025Ron": 2585286,
+  "roa2025": 6.25,
+  "roe2025": 95.62,
+  "note": "A működési KPI-k a CANAL DE VANZARE, FURNIZORI 1, 2026 és DEPOZIT lapokból származó összesítésekre épülnek."
+}

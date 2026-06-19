@@ -1,0 +1,11 @@
+{
+  "kpis.json": "Projekt-KPI-k a feltöltött Excel összesítő lapjai alapján.",
+  "receivables_by_channel.json": "Bruttó, retúr/kompenzáció és nettó követelés értékesítési csatornánként.",
+  "monthly_flows.json": "Havi beáramlási idősor: bruttó, retúr/kompenzáció, nettó.",
+  "top_ka_clients.json": "A KA csatorna kiemelt partnerei nettó fennállás alapján.",
+  "weekly_schedule.json": "Bevételi ütemezés: hét × hónap hőtérkép.",
+  "suppliers_stacked.json": "Beszállítói kifizetési kötelezettségek komponensek szerint.",
+  "cash_by_currency.json": "Legfrissebb banki egyenleg devizánként, RON-egyenértékben.",
+  "deposits.json": "Lekötött betétek idősávban.",
+  "financial_kpis.json": "Publikus mérlegadatokból számolt ROA, ROE, nettó profitráta, eladósodottság."
+}

@@ -1,0 +1,122 @@
+[
+  {
+    "partner": "DEDEMAN SRL",
+    "channel": "KA",
+    "gross": 744039.58,
+    "returns": -14687.0,
+    "net": 729352.58,
+    "docs": 1129
+  },
+  {
+    "partner": "ALTEX ROMANIA SRL",
+    "channel": "KA",
+    "gross": 639196.09,
+    "returns": -137123.67,
+    "net": 502072.42,
+    "docs": 228
+  },
+  {
+    "partner": "SAVELECTRO S.R.L.",
+    "channel": "Agenti",
+    "gross": 213819.19,
+    "returns": 0.0,
+    "net": 213819.19,
+    "docs": 316
+  },
+  {
+    "partner": "ADA ELECTRIC SRL",
+    "channel": "Agenti",
+    "gross": 117837.04,
+    "returns": -220.95,
+    "net": 117616.09,
+    "docs": 20
+  },
+  {
+    "partner": "VALORIS SRL",
+    "channel": "Agenti",
+    "gross": 88640.95,
+    "returns": -454.86,
+    "net": 88186.09,
+    "docs": 15
+  },
+  {
+    "partner": "ELSAMA MG IMPEX SRL",
+    "channel": "Agenti",
+    "gross": 81528.51,
+    "returns": -2852.2,
+    "net": 78676.31,
+    "docs": 22
+  },
+  {
+    "partner": "VOLTA GRUP SRL",
+    "channel": "Agenti",
+    "gross": 61925.56,
+    "returns": 0.0,
+    "net": 61925.56,
+    "docs": 15
+  },
+  {
+    "partner": "AMBIENT PRO CONCEPT S.R.L.",
+    "channel": "KA",
+    "gross": 49666.66,
+    "returns": -2429.77,
+    "net": 47236.89,
+    "docs": 28
+  },
+  {
+    "partner": "LUSTRAVIT S.R.L.",
+    "channel": "Agenti",
+    "gross": 40982.61,
+    "returns": 0.0,
+    "net": 40982.61,
+    "docs": 15
+  },
+  {
+    "partner": "CHALLENGE COM SRL",
+    "channel": "Agenti",
+    "gross": 36011.94,
+    "returns": -108.85,
+    "net": 35903.09,
+    "docs": 18
+  },
+  {
+    "partner": "HORNBACH CENTRALA SRL",
+    "channel": "KA",
+    "gross": 35477.94,
+    "returns": 0.0,
+    "net": 35477.94,
+    "docs": 149
+  },
+  {
+    "partner": "N & M ELECTRO SRL",
+    "channel": "Agenti",
+    "gross": 34084.08,
+    "returns": 0.0,
+    "net": 34084.08,
+    "docs": 2
+  },
+  {
+    "partner": "MC COJOM S.R.L.",
+    "channel": "Agenti",
+    "gross": 81751.47,
+    "returns": -47719.51,
+    "net": 34031.96,
+    "docs": 84
+  },
+  {
+    "partner": "WATT OFERTA SRL",
+    "channel": "Agenti",
+    "gross": 31929.53,
+    "returns": 0.0,
+    "net": 31929.53,
+    "docs": 7
+  },
+  {
+    "partner": "FAMILIA PRODIMPEX S.R.L.",
+    "channel": "Vanzari proiecte",
+    "gross": 32128.55,
+    "returns": -459.9,
+    "net": 31668.65,
+    "docs": 7
+  }
+]
